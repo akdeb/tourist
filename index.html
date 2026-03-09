@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Elevator Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <aside class="elevator-panel">
+      <div class="elevator-box">
+        <h1 class="logo">WORLD ELEVATOR</h1>
+        <div class="floor-display">FLOOR <span id="current-floor">1</span> / 194</div>
+
+        <div class="elevator-door" id="elevator-door">
+          <div class="door-left"></div>
+          <div class="door-right"></div>
+          <div class="npc" id="npc" hidden>
+            <div class="npc-head"></div>
+            <div class="npc-body"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="up-btn">▲ UP</button>
+          <button id="down-btn">▼ DOWN</button>
+        </div>
+
+        <p class="hint">Move: A/D or ◀/▶ | Jump: W/Space</p>
+      </div>
+    </aside>
+
+    <main class="world-panel">
+      <section class="country-stage">
+        <div class="hud">
+          <div id="country-name"></div>
+          <div id="country-message"></div>
+          <div id="country-meta"></div>
+          <div id="country-highlights"></div>
+          <div id="relic-progress"></div>
+        </div>
+
+        <div class="scene-window" id="scene-window">
+          <div class="scene-sky" id="scene-sky"></div>
+          <div class="scene-world" id="scene-world">
+            <div class="ground" id="ground"></div>
+            <div class="elevator-shell"></div>
+            <div class="player" id="player"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./countries/manifest.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
